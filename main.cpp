@@ -5,7 +5,7 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
-    MainWindow game;
+    TicTacToe game;
     game.show();
 
     return app.exec();
